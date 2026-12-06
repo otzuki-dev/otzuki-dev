@@ -23,16 +23,40 @@ Stripe checkout, gated guides, EN / ES / PT.
 **[marse-workshop.com](https://marse-workshop.com)** — Workshops landing  
 Per-city deep links.
 
+**[ORBIT — live demo](https://otzuki-dev.github.io/orbit-analytics/)**  
+Concept SaaS analytics workspace with two complete themes and hand-built SVG charts.
+
+**[AUREL — live demo](https://otzuki-dev.github.io/aurel-skincare/)**  
+Concept luxury skincare e-commerce with product dossiers, ritual builder and checkout.
+
+**[MONOLITH — live demo](https://otzuki-dev.github.io/monolith-studio/)**  
+Concept architecture practice dossier with four themes and a spatial fly-through.
+
+**[SONAR — live demo](https://otzuki-dev.github.io/sonar-label/)**  
+Concept music label and festival with catalogue, event radar and checkout.
+
 **[kinescope-90.pages.dev](https://kinescope-90.pages.dev)** — Video.js 10 skin  
 Built for a design challenge.
 
 ## Open source
 
+**[AUREL](https://github.com/otzuki-dev/aurel-skincare)** — Luxury skincare e-commerce concept  
+Editorial storefront, product dossiers, ritual builder, persistent cart and a four-step checkout.
+
+**[ORBIT](https://github.com/otzuki-dev/orbit-analytics)** — SaaS analytics workspace concept  
+Seven modules, two complete themes, hand-built SVG charts and CSV/invoice export.
+
+**[MONOLITH](https://github.com/otzuki-dev/monolith-studio)** — Architecture practice dossier concept  
+Interactive SVG viewport, four project dossiers, spatial fly-through and four themes.
+
+**[SONAR](https://github.com/otzuki-dev/sonar-label)** — Music label and festival concept  
+Catalogue, release dossiers, festival radar, cart and checkout across two full themes.
+
 **[KINESCOPE-90](https://github.com/otzuki-dev/kinescope-90)** — Video.js 10 React skin  
 8 chassis finishes · 11 CRT treatments · 3 layouts.
 
 **[ATELIER FLORENCE](https://github.com/otzuki-dev/atelier-florence)** — Luxury fashion house concept  
-One self-contained page: catalog filters, lookbook, wishlist, cart and a two-step checkout.
+Catalog filters, lookbook, wishlist, cart and a two-step checkout.
 
 ---
 
