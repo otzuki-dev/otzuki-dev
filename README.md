@@ -2,7 +2,9 @@
 
 # ŌTZUKI
 
-**Creative technologist.** Commercial web systems, product interfaces, and 3D that ships.
+**3D Creative Technologist / AI Builder.** Commercial web systems, product interfaces, and 3D that ships.
+
+AI writes the code under my direction; I own architecture, visual direction, QA and delivery. I do not ship unreviewed AI output.
 
 [Portfolio](https://otzuki.pages.dev) · [Telegram](https://t.me/OTZUKI_DEV) · [Email](mailto:otzuki_dev@outlook.com)
 
